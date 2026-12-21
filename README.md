@@ -72,4 +72,4 @@ The terrain research used alpine samples from the Siachen region and the western
 
 ## License
 
-The original code and included model weights are available under the [MIT License](LICENSE). Third-party datasets and dependencies retain their own terms.
+This version’s original code, documentation, bundled weights and synthetic illustration are source-available under the [Public No-Anthropic License 1.0](LICENSE), as scoped in [NOTICE](NOTICE). This license does not authorize Anthropic use or giving Claude or Claude Code access to covered material, including for private work. Other AI tools are generally permitted under the terms. Earlier MIT grants and third-party terms are unchanged; see the [preserved MIT notice](LICENSES/MIT.txt).

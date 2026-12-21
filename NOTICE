@@ -1,0 +1,9 @@
+RimoTerrain
+Copyright (c) 2026 WZ-123
+First covered version: the commit introducing this PNAL designation, for the material identified below. Prior grants and independent permissions are not revoked.
+
+Covered material: Original project source in RimoCombined/ and the root Python scripts, project documentation, and the explicitly designated original artifacts weights/relief.npz, weights/branch-flow.npz, weights/angles.json and the synthetic hillshade.png.
+
+Separate terms and exclusions: Third-party dependencies, datasets and upstream material are not relicensed. Source DEMs and training datasets are not distributed here and retain their own terms; see the Data credits in README.md.
+
+License: Public No-Anthropic License 1.0 (LicenseRef-PNAL-1.0). See LICENSE for the complete authoritative text. The original MIT notice is preserved in LICENSES/MIT.txt; earlier MIT grants remain in effect for the material they cover.
